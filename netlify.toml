@@ -21,3 +21,10 @@
   from = "/interstate-moving"
   to = "/long-distance-moving/"
   status = 301
+
+# Send the Netlify address to the real domain so Google only indexes handhmovers.com
+[[redirects]]
+  from = "https://hh-movers.netlify.app/*"
+  to = "https://handhmovers.com/:splat"
+  status = 301
+  force = true
