@@ -24,8 +24,11 @@
 <script type="application/ld+json">
 {"@context": "https://schema.org", "@graph": [{"@type": "MovingCompany", "@id": "https://handhmovers.com/#business", "name": "H&H Movers", "alternateName": "H and H Movers", "legalName": "Donna Declutter LLC", "description": "Moving company based in Santa Rosa, CA offering local, long-distance (within California), senior and commercial moves plus packing and unpacking across Sonoma and Marin counties.", "slogan": "Pack it, move it, settle in", "url": "https://handhmovers.com/", "telephone": "+1-707-583-9492", "logo": "https://handhmovers.com/images/hh-logo.svg", "image": "https://handhmovers.com/images/og-image.png", "address": {"@type": "PostalAddress", "addressLocality": "Santa Rosa", "addressRegion": "CA", "addressCountry": "US"}, "areaServed": [{"@type": "AdministrativeArea", "name": "Sonoma County, CA"}, {"@type": "AdministrativeArea", "name": "Marin County, CA"}, {"@type": "City", "name": "Santa Rosa, CA"}, {"@type": "City", "name": "Sebastopol, CA"}, {"@type": "City", "name": "Petaluma, CA"}, {"@type": "City", "name": "Healdsburg, CA"}, {"@type": "City", "name": "Windsor, CA"}, {"@type": "City", "name": "Rohnert Park, CA"}, {"@type": "City", "name": "Cotati, CA"}, {"@type": "City", "name": "Penngrove, CA"}, {"@type": "City", "name": "Forestville, CA"}, {"@type": "City", "name": "Sonoma, CA"}, {"@type": "City", "name": "Novato, CA"}, {"@type": "City", "name": "San Rafael, CA"}, {"@type": "City", "name": "Mill Valley, CA"}], "hasOfferCatalog": {"@type": "OfferCatalog", "name": "Moving services", "itemListElement": [{"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Local Moving", "url": "https://handhmovers.com/local-moving/"}}, {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Long-Distance Moving Within California", "url": "https://handhmovers.com/long-distance-moving/"}}, {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Senior Moving & Downsizing", "url": "https://handhmovers.com/senior-moving/"}}, {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Packing & Unpacking", "url": "https://handhmovers.com/packing-unpacking/"}}, {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Commercial & Office Moving", "url": "https://handhmovers.com/commercial-moving/"}}]}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://handhmovers.com/"}, {"@type": "ListItem", "position": 2, "name": "Free Moving Estimate", "item": "https://handhmovers.com/free-estimate/"}]}]}
 </script>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Mulish:wght@300;400;600;700;800;900&amp;display=swap" rel="stylesheet">
+<link rel="preload" href="/fonts/mulish-latin.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+@font-face{font-family:'Mulish';font-style:normal;font-weight:200 1000;font-display:swap;src:url(/fonts/mulish-latin-ext.woff2) format('woff2');unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C4,U+2113,U+2C60-2C7F,U+A720-A7FF}
+@font-face{font-family:'Mulish';font-style:normal;font-weight:200 1000;font-display:swap;src:url(/fonts/mulish-latin.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+</style>
 <style>
 body{margin:0;background:#F7F6F2;color:#1B2430;font-family:'Source Sans 3',system-ui,sans-serif;font-size:18px;line-height:1.55}
 a{color:#12304D}a:hover{color:#2F7D4F}
@@ -55,7 +58,7 @@ p{margin:0}
 .fields{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:18px 20px}
 .field{display:flex;flex-direction:column;gap:6px}
 .field label,.legend{font-weight:700;font-size:16px;color:var(--navy)}
-.field input,.field select,.field textarea{font:inherit;font-size:17px;padding:12px 14px;border:1px solid #B9B6AD;border-radius:8px;background:#fff;color:#1B2430;min-height:50px;width:100%}
+.field input,.field select,.field textarea{font:inherit;font-size:17px;padding:12px 14px;border:1px solid #7C7D7D;border-radius:8px;background:#fff;color:#1B2430;min-height:50px;width:100%}
 .field textarea{min-height:130px;resize:vertical}
 fieldset{border:0;margin:0;padding:0;display:flex;flex-direction:column;gap:10px}
 .checks{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:10px 20px}
@@ -63,7 +66,9 @@ fieldset{border:0;margin:0;padding:0;display:flex;flex-direction:column;gap:10px
 .check input{width:20px;height:20px;accent-color:var(--accent)}
 .hint{font-size:15px;color:#4A5563}
 .panel{background:var(--navy);color:#fff;border-radius:14px;padding:30px;display:flex;flex-direction:column;gap:14px}
-.panel h3{color:#fff}
+.panel h2{color:#fff}
+.side h2{font-size:22px;font-weight:800;text-transform:none;line-height:1.2}
+.req{font-weight:400;font-size:14px;color:#535353}
 .panel a{color:#fff;font-weight:700}
 .big{font-family:'Barlow Condensed',sans-serif;font-size:38px;font-weight:700;text-decoration:none}
 .card{background:#fff;border:1px solid #E3E1DA;border-radius:14px;padding:30px;display:flex;flex-direction:column;gap:12px}
@@ -108,7 +113,12 @@ html{scroll-behavior:smooth}
 img{max-width:100%}
 .skip{position:absolute;left:-9999px;top:0;background:#FADF4E;color:#242626;padding:10px 16px;font-weight:800;z-index:10}
 .skip:focus{left:12px;top:12px}
-a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible,summary:focus-visible{outline:3px solid #FADF4E;outline-offset:2px}
+a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible,summary:focus-visible{outline:3px solid #242626;outline-offset:3px;box-shadow:0 0 0 3px #FADF4E}
+.skip:focus{outline:3px solid #242626;outline-offset:0}
+.legal a{text-decoration:underline;text-underline-offset:3px}
+.foot h2.fh{font-size:18px;line-height:1.3;margin:0 0 12px}
+.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation-duration:.01ms!important;transition-duration:.01ms!important}}
 @media (min-width:1101px){
  .topin{gap:12px 24px;flex-wrap:nowrap}
  .nav{flex-wrap:nowrap;gap:0 18px}
@@ -149,7 +159,7 @@ a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,te
 
 <header class="top" id="top">
 <div class="wrap topin">
-<a href="/" class="brand" aria-label="H&amp;H Movers home"><img class="logo" src="/images/hh-logo.svg" alt="" width="60" height="60"><span class="bwrap"><span class="bname">H&amp;H Movers</span><span class="btag">Pack it, move it, settle in</span></span></a>
+<a href="/" class="brand"><img class="logo" src="/images/hh-logo.svg" alt="" width="60" height="60"><span class="bwrap"><span class="bname">H&amp;H Movers</span><span class="btag">Pack it, move it, settle in</span></span></a>
 <nav class="nav" aria-label="Services">
 <a href="/local-moving/">Local Moving</a>
 <a href="/long-distance-moving/">Long Distance</a>
@@ -173,8 +183,8 @@ a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,te
 <input type="hidden" name="form-name" value="estimate">
 <p hidden><label>Leave this empty: <input name="company-website"></label></p>
 <div class="fields">
-<div class="field"><label for="q-name">Your name</label><input id="q-name" name="name" required type="text" autocomplete="name"></div>
-<div class="field"><label for="q-phone">Phone</label><input id="q-phone" name="phone" required type="tel" autocomplete="tel"></div>
+<div class="field"><label for="q-name">Your name <span class="req">(required)</span></label><input id="q-name" name="name" required type="text" autocomplete="name"></div>
+<div class="field"><label for="q-phone">Phone <span class="req">(required)</span></label><input id="q-phone" name="phone" required type="tel" autocomplete="tel"></div>
 <div class="field"><label for="q-email">Email</label><input id="q-email" name="email" type="email" autocomplete="email"></div>
 <div class="field"><label for="q-type">Type of move</label><select id="q-type" name="move_type"><option>Local move</option><option>Long-distance move (within California)</option><option>Senior move / downsizing</option><option>Packing or unpacking only</option><option>Commercial / office move</option><option>Not sure yet</option></select></div>
 <div class="field"><label for="q-date">Preferred move date</label><input id="q-date" name="move_date" type="date"></div>
@@ -196,12 +206,13 @@ a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,te
 <div class="field"><label for="q-notes">Anything else we should know?</label><textarea id="q-notes" name="notes" placeholder="Stairs, elevators, tight parking, special items, timing..."></textarea></div>
 <div class="field"><label for="q-photos">Photos (optional)</label><input id="q-photos" name="photos" type="file" multiple accept="image/*"><span class="hint">Photos of each room help us give a faster, more accurate estimate.</span></div>
 <div style="display: flex; flex-wrap: wrap; align-items: center; gap: 16px"><button class="btn" type="submit">Request my free estimate</button><span class="hint">We'll get back to you quickly with next steps.</span></div>
+<p class="hint">We use what you send only to prepare your estimate and plan your move. We never sell it. See our <a href="/privacy/">Privacy Policy</a>.</p>
 </form>
 
 <aside class="side">
-<div class="panel"><h3>Prefer to talk?</h3><a class="big" href="tel:7075839492">707-583-9492</a></div>
-<div class="card"><h3>What happens next</h3><ol class="ol"><li>We review your details and any photos.</li><li>We call to ask a few questions or set up a walkthrough.</li><li>You get a clear, written estimate.</li><li>Pick your date and we take it from there.</li></ol></div>
-<div class="card"><h3>Licensed mover</h3><p>Operated by Donna Declutter LLC dba Hemmin' &amp; Hauling<br>CA PUC CAL-T200551<br>USDOT 3839813</p></div>
+<div class="panel"><h2>Prefer to talk?</h2><a class="big" href="tel:7075839492">707-583-9492</a></div>
+<div class="card"><h2>What happens next</h2><ol class="ol"><li>We review your details and any photos.</li><li>We call to ask a few questions or set up a walkthrough.</li><li>You get a clear, written estimate.</li><li>Pick your date and we take it from there.</li></ol></div>
+<div class="card"><h2>Licensed mover</h2><p>Operated by Donna Declutter LLC dba Hemmin' &amp; Hauling<br>CA PUC CAL-T200551<br>USDOT 3839813</p></div>
 </aside>
 </div>
 

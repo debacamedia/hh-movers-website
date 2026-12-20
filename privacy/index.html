@@ -24,8 +24,11 @@
 <script type="application/ld+json">
 {"@context": "https://schema.org", "@graph": [{"@type": "MovingCompany", "@id": "https://handhmovers.com/#business", "name": "H&H Movers", "alternateName": "H and H Movers", "legalName": "Donna Declutter LLC", "description": "Moving company based in Santa Rosa, CA offering local, long-distance (within California), senior and commercial moves plus packing and unpacking across Sonoma and Marin counties.", "slogan": "Pack it, move it, settle in", "url": "https://handhmovers.com/", "telephone": "+1-707-583-9492", "logo": "https://handhmovers.com/images/hh-logo.svg", "image": "https://handhmovers.com/images/og-image.png", "address": {"@type": "PostalAddress", "addressLocality": "Santa Rosa", "addressRegion": "CA", "addressCountry": "US"}, "areaServed": [{"@type": "AdministrativeArea", "name": "Sonoma County, CA"}, {"@type": "AdministrativeArea", "name": "Marin County, CA"}, {"@type": "City", "name": "Santa Rosa, CA"}, {"@type": "City", "name": "Sebastopol, CA"}, {"@type": "City", "name": "Petaluma, CA"}, {"@type": "City", "name": "Healdsburg, CA"}, {"@type": "City", "name": "Windsor, CA"}, {"@type": "City", "name": "Rohnert Park, CA"}, {"@type": "City", "name": "Cotati, CA"}, {"@type": "City", "name": "Penngrove, CA"}, {"@type": "City", "name": "Forestville, CA"}, {"@type": "City", "name": "Sonoma, CA"}, {"@type": "City", "name": "Novato, CA"}, {"@type": "City", "name": "San Rafael, CA"}, {"@type": "City", "name": "Mill Valley, CA"}], "hasOfferCatalog": {"@type": "OfferCatalog", "name": "Moving services", "itemListElement": [{"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Local Moving", "url": "https://handhmovers.com/local-moving/"}}, {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Long-Distance Moving Within California", "url": "https://handhmovers.com/long-distance-moving/"}}, {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Senior Moving & Downsizing", "url": "https://handhmovers.com/senior-moving/"}}, {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Packing & Unpacking", "url": "https://handhmovers.com/packing-unpacking/"}}, {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Commercial & Office Moving", "url": "https://handhmovers.com/commercial-moving/"}}]}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://handhmovers.com/"}, {"@type": "ListItem", "position": 2, "name": "Privacy Policy", "item": "https://handhmovers.com/privacy/"}]}]}
 </script>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Mulish:wght@300;400;600;700;800;900&amp;display=swap" rel="stylesheet">
+<link rel="preload" href="/fonts/mulish-latin.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+@font-face{font-family:'Mulish';font-style:normal;font-weight:200 1000;font-display:swap;src:url(/fonts/mulish-latin-ext.woff2) format('woff2');unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C4,U+2113,U+2C60-2C7F,U+A720-A7FF}
+@font-face{font-family:'Mulish';font-style:normal;font-weight:200 1000;font-display:swap;src:url(/fonts/mulish-latin.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+</style>
 <style>
 body{margin:0;background:#F7F6F2;color:#1B2430;font-family:'Source Sans 3',system-ui,sans-serif;font-size:18px;line-height:1.55}
 a{color:#12304D}a:hover{color:#2F7D4F}
@@ -89,7 +92,7 @@ p{margin:0}
 .band .btn{background:#fff;color:var(--navy)}
 .foot{background:#0E1B29;color:#C9D1DB;font-size:16px}
 .footin{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:36px;padding-top:64px;padding-bottom:40px}
-.foot h4{font-family:'Barlow Condensed',sans-serif;font-size:20px;text-transform:uppercase;letter-spacing:.06em;color:#fff;margin:0 0 12px}
+.foot h2.fh{font-family:'Barlow Condensed',sans-serif;font-size:20px;text-transform:uppercase;letter-spacing:.06em;color:#fff;margin:0 0 12px}
 .foot a{color:#fff;text-decoration:none}
 .foot a:hover{color:#A9D9B9}
 .foot ul{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:8px}
@@ -125,7 +128,7 @@ h3{font-size:22px;font-weight:800}
 .band .btn{background:var(--navy);color:#fff}.band .btn:hover{color:#fff}
 .band .btn.ghost{background:transparent;color:#242626;box-shadow:inset 0 0 0 2px #242626}.band .btn.ghost:hover{color:#242626}
 .foot{background:var(--navy);color:#D3D4D4}
-.foot h4{font-family:'Mulish',sans-serif;font-size:18px;font-weight:600;letter-spacing:.08em;color:var(--accent)}
+.foot h2.fh{font-family:'Mulish',sans-serif;font-size:18px;font-weight:600;letter-spacing:.08em;color:var(--accent)}
 .foot a:hover{color:var(--accent)}
 .legal{border-top-color:#3E4141}
 .ctabar{background:var(--accent);color:#242626}
@@ -138,11 +141,18 @@ h3{font-size:22px;font-weight:800}
 .card .more{color:#242626;text-decoration:underline;text-decoration-color:var(--accent);text-decoration-thickness:3px;text-underline-offset:5px}
 
 /* site additions */
+.prose ul{margin:0;padding-left:24px;display:flex;flex-direction:column;gap:10px}
+.prose h2{margin-top:16px}
 html{scroll-behavior:smooth}
 img{max-width:100%}
 .skip{position:absolute;left:-9999px;top:0;background:#FADF4E;color:#242626;padding:10px 16px;font-weight:800;z-index:10}
 .skip:focus{left:12px;top:12px}
-a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible,summary:focus-visible{outline:3px solid #FADF4E;outline-offset:2px}
+a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible,summary:focus-visible{outline:3px solid #242626;outline-offset:3px;box-shadow:0 0 0 3px #FADF4E}
+.skip:focus{outline:3px solid #242626;outline-offset:0}
+.legal a{text-decoration:underline;text-underline-offset:3px}
+.foot h2.fh{font-size:18px;line-height:1.3;margin:0 0 12px}
+.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation-duration:.01ms!important;transition-duration:.01ms!important}}
 @media (min-width:1101px){
  .topin{gap:12px 24px;flex-wrap:nowrap}
  .nav{flex-wrap:nowrap;gap:0 18px}
@@ -183,7 +193,7 @@ a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,te
 
 <header class="top" id="top">
 <div class="wrap topin">
-<a href="/" class="brand" aria-label="H&amp;H Movers home"><img class="logo" src="/images/hh-logo.svg" alt="" width="60" height="60"><span class="bwrap"><span class="bname">H&amp;H Movers</span><span class="btag">Pack it, move it, settle in</span></span></a>
+<a href="/" class="brand"><img class="logo" src="/images/hh-logo.svg" alt="" width="60" height="60"><span class="bwrap"><span class="bname">H&amp;H Movers</span><span class="btag">Pack it, move it, settle in</span></span></a>
 <nav class="nav" aria-label="Services">
 <a href="/local-moving/">Local Moving</a>
 <a href="/long-distance-moving/">Long Distance</a>
@@ -195,28 +205,76 @@ a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,te
 </div>
 </header>
 
-<main id="main"><section class="sec"><div class="wrap" style="max-width: 760px; display: flex; flex-direction: column; gap: 20px">
+<main id="main"><section class="sec"><div class="wrap prose" style="max-width: 760px; display: flex; flex-direction: column; gap: 20px">
 <h1>Privacy Policy</h1>
-<p><em>Last updated: December 6, 2026</em></p>
-<p>This policy explains what information H&amp;H Movers (operated by Donna Declutter LLC dba Hemmin' &amp; Hauling) collects through handhmovers.com and how we use it.</p>
-<h2>What we collect</h2>
-<p>When you request an estimate, we collect what you enter in the form: your name, phone number, email address, moving addresses and dates, details about your move, and any photos you choose to upload. If you call us, we have your phone number and what you tell us.</p>
-<p>Like most websites, our hosting provider automatically records basic technical information such as your IP address and browser type to keep the site running and secure. We do not use advertising trackers.</p>
+<p><em>Effective date: December 20, 2026</em></p>
+<p>This policy explains what personal information H&amp;H Movers collects through handhmovers.com, by phone and while providing moving services, how we use it, who we share it with, and the choices you have. H&amp;H Movers is operated by Donna Declutter LLC dba Hemmin' &amp; Hauling, based in Santa Rosa, California ("we," "us").</p>
+
+<h2>Information we collect</h2>
+<p><strong>What you give us.</strong> When you request an estimate, we collect what you enter in the form: your name, phone number, email address, the cities or ZIP codes you're moving from and to, your preferred date, the size and type of your move, the extra services you're interested in, any notes, and any photos you choose to upload. Photos of your home can show your belongings and rooms, so please don't include anything you'd rather we not see. If you call or book a move, we also collect what you tell us, such as street addresses, access details (stairs, parking, elevators), inventory and scheduling information.</p>
+<p><strong>What's collected automatically.</strong> Our website host automatically records basic technical information when you visit, such as your IP address, browser type, the pages you request and the time of the request. This is used to deliver the site, keep it secure and prevent spam.</p>
+<p><strong>What we don't collect.</strong> This site does not use cookies for advertising or analytics, does not include advertising or social media trackers, and does not take payments. Our fonts are served from our own site, so viewing a page does not send your information to a font provider.</p>
+
 <h2>How we use it</h2>
-<p>We use your information only to respond to your request, prepare your estimate, plan and carry out your move, and keep records required for licensed movers in California. We do not sell or rent your information.</p>
+<ul>
+<li>To respond to your request and prepare your estimate.</li>
+<li>To plan, schedule and carry out your move, and to contact you about it.</li>
+<li>To keep the business, shipping and estimate records that California requires licensed household goods movers to keep.</li>
+<li>To keep the website secure and block spam and fraud.</li>
+<li>To comply with the law and protect our rights.</li>
+</ul>
+<p>We don't use your information for anything unrelated to these purposes without telling you first.</p>
+
 <h2>Who we share it with</h2>
-<p>Your information is stored with the service providers that run this website and its estimate form (Netlify). If your move includes sorting, donation or haul-away, we may share the details needed with our sister companies, Hemmin' &amp; Hauling and Donna Declutter. We may also disclose information when the law requires it.</p>
-<h2>Your choices</h2>
-<p>You can ask us to see, correct or delete the information you've sent us. California residents have these rights under the California Consumer Privacy Act. Call us at <a href="tel:7075839492">707-583-9492</a> and we'll take care of it.</p>
-<h2>Changes</h2>
-<p>If we change this policy, we'll update it on this page with a new date.</p>
+<ul>
+<li><strong>Service providers.</strong> Our website and estimate form are hosted by Netlify, which stores form submissions and uploaded photos on our behalf. Service providers may only use your information to provide their services to us.</li>
+<li><strong>Our sister companies.</strong> If your move includes sorting, organizing, donation or haul-away, we share the details needed for that work with Hemmin' &amp; Hauling and Donna Declutter.</li>
+<li><strong>When the law requires it.</strong> We may disclose information to comply with a law, court order or request from a regulator such as the California Public Utilities Commission, or to protect the safety and rights of our customers, crew or others.</li>
+<li><strong>If the business changes hands.</strong> If our moving business is reorganized, merged or sold, including the planned transfer to H&amp;H Movers LLC, your information may be transferred to the new operator, who must protect it under this policy.</li>
+</ul>
+<p><strong>We do not sell your personal information, and we do not share it for cross-context behavioral advertising.</strong> We have not done so in the past 12 months. We do not disclose personal information to third parties for their own direct marketing purposes.</p>
+
+<h2>How long we keep it</h2>
+<p>We keep estimate requests and move records for as long as we need them to serve you, and as long as California law requires movers to keep records. Estimate requests that don't turn into a move are deleted when we no longer need them. Photos are kept only as long as they're useful for your estimate or move.</p>
+
+<h2>How we protect it</h2>
+<p>The site is served only over an encrypted (HTTPS) connection, and access to form submissions is limited to the people who handle your estimate and move. No system is perfectly secure, but we take reasonable steps to protect your information.</p>
+
+<h2>Your California privacy rights</h2>
+<p>If you live in California, you can ask us to:</p>
+<ul>
+<li><strong>Know</strong> what personal information we have about you, where it came from, why we have it and who we've shared it with, and get a copy of it.</li>
+<li><strong>Correct</strong> information that's inaccurate.</li>
+<li><strong>Delete</strong> information you've given us, unless we need to keep it to finish your move or the law requires us to keep it.</li>
+<li><strong>Opt out of sale or sharing.</strong> We don't sell or share personal information, so there is nothing to opt out of, but you're welcome to ask.</li>
+<li><strong>Limit the use of sensitive information.</strong> We only use sensitive information, if any, to provide the services you asked for.</li>
+</ul>
+<p>We won't treat you differently or charge you more for using these rights. You can also have an authorized agent make a request for you; we may ask the agent for proof that you authorized them. These rights come from the California Consumer Privacy Act as amended by the California Privacy Rights Act, and we honor them for every customer whether or not that law applies to a business of our size.</p>
+
+<h2>How to make a request</h2>
+<p>Call us at <a href="tel:7075839492">707-583-9492</a>, or send a note through our <a href="/free-estimate/">estimate form</a> and say it's a privacy request. To protect you, we'll confirm your identity, usually by matching your name and phone number to our records, before we share or delete anything. We'll respond within 45 days, and will let you know if we need more time.</p>
+
+<h2>Do Not Track and Global Privacy Control</h2>
+<p>Because we don't track visitors across websites or use advertising trackers, our site works the same way whether or not your browser sends a "Do Not Track" or Global Privacy Control signal. If your browser sends a Global Privacy Control signal, we treat it as a request to opt out of any sale or sharing of your information.</p>
+
+<h2>Children</h2>
+<p>This site is meant for adults planning a move. We don't knowingly collect information from children under 16. If you believe a child has sent us information, call us and we'll delete it.</p>
+
+<h2>Links to other sites</h2>
+<p>Our site links to our sister companies' websites. Those sites have their own privacy practices, and this policy doesn't cover them.</p>
+
+<h2>Changes to this policy</h2>
+<p>If we change this policy, we'll post the new version on this page and update the effective date above. If a change significantly affects how we use information you've already given us, we'll let you know before it applies to you.</p>
+
+<h2>Contact us</h2>
+<p>H&amp;H Movers, operated by Donna Declutter LLC dba Hemmin' &amp; Hauling<br>Santa Rosa, California<br>Phone: <a href="tel:7075839492">707-583-9492</a></p>
 </div></section></main>
 <footer class="foot">
 <div class="wrap footin">
 <div style="display: flex; flex-direction: column; gap: 14px"><a href="/" class="brand"><img class="logo" src="/images/hh-logo.svg" alt="" width="60" height="60"><span class="bname">H&amp;H Movers</span></a><p>H&amp;H Movers. Professional moving from the team behind Hemmin' &amp; Hauling.</p></div>
-<div><h4>Services</h4><ul><li><a href="/local-moving/">Local Moving</a></li><li><a href="/long-distance-moving/">Long-Distance Moving</a></li><li><a href="/senior-moving/">Senior Moving</a></li><li><a href="/packing-unpacking/">Packing &amp; Unpacking</a></li><li><a href="/commercial-moving/">Commercial Moving</a></li></ul></div>
-<div><h4>Contact</h4><ul><li><a href="tel:7075839492">707-583-9492</a></li><li>Santa Rosa, CA</li><li>Serving Sonoma &amp; Marin Counties</li><li><a href="/free-estimate/">Request an estimate</a></li></ul></div>
-<div><h4>Sister companies</h4><ul><li><a href="https://www.hemminandhauling.com/">Hemmin' &amp; Hauling — junk removal</a></li><li><a href="https://www.donnadeclutter.com/">Donna Declutter — organizing</a></li></ul></div>
+<div><h2 class="fh">Services</h2><ul><li><a href="/local-moving/">Local Moving</a></li><li><a href="/long-distance-moving/">Long-Distance Moving</a></li><li><a href="/senior-moving/">Senior Moving</a></li><li><a href="/packing-unpacking/">Packing &amp; Unpacking</a></li><li><a href="/commercial-moving/">Commercial Moving</a></li></ul></div>
+<div><h2 class="fh">Contact</h2><ul><li><a href="tel:7075839492">707-583-9492</a></li><li>Santa Rosa, CA</li><li>Serving Sonoma &amp; Marin Counties</li><li><a href="/free-estimate/">Request an estimate</a></li></ul></div>
+<div><h2 class="fh">Sister companies</h2><ul><li><a href="https://www.hemminandhauling.com/">Hemmin' &amp; Hauling — junk removal</a></li><li><a href="https://www.donnadeclutter.com/">Donna Declutter — organizing</a></li></ul></div>
 </div>
 <div class="wrap legal"><span>© 2026 H&amp;H Movers · Operated by Donna Declutter LLC dba Hemmin' &amp; Hauling · CA PUC CAL-T200551 · USDOT 3839813</span><span><a href="/privacy/">Privacy Policy</a> · <a href="/accessibility/">Accessibility</a></span></div>
 </footer>
